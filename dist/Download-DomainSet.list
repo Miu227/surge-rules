@@ -1,18 +1,18 @@
 # Mirrored by GitHub Actions
-# Updated at: 2026-12-01 02:25:48 UTC
+# Updated at: 2026-12-02 02:52:14 UTC
 # Source file: Download-DomainSet.list
 
 #########################################
 # Sukka's Ruleset - Large Files Hosting Domains
-# Last Updated: 2026-11-30T09:44:06.121Z
-# Size: 1969
+# Last Updated: 2026-12-01T14:04:21.547Z
+# Size: 1971
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains for software updating & large file hosting.
 #
-# $content-hash-v1$:j-Q8U0Wv8jJ0Y792LYAVO4pgfRJh520z42QJMEZU140$
+# $content-hash-v1$:znCQ1QYgoT1KcUng9uM8xyKh5TfmcDUpJpUyfhI37rE$
 #########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .gcr.io
@@ -378,6 +378,7 @@ dl.circleci.com
 dl.l.google.com
 dl.snipaste.com
 dl.vanadium.app
+download.cue.im
 dw.uptodown.net
 .dyn.riotcdn.net
 .edge.kernel.org
@@ -885,6 +886,7 @@ pkg.cloudflare.com
 pkgs.tailscale.com
 registry.npmjs.com
 registry.npmjs.org
+releases.astral.sh
 repo.ialab.dsu.edu
 repo.sleeping.town
 repo2.shinjiru.com
