@@ -1,18 +1,18 @@
 # Mirrored by GitHub Actions
-# Updated at: 2026-12-24 06:17:25 UTC
+# Updated at: 2026-12-24 18:52:23 UTC
 # Source file: CDN-DomainSet.list
 
 #########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-12-17T15:29:00.687Z
-# Size: 4703
+# Last Updated: 2026-12-24T12:55:00.849Z
+# Size: 4704
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains object storage and static assets CDN domains.
 #
-# $content-hash-v1$:8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA$
+# $content-hash-v1$:jVhKo7Rt7_3Wa9oHVWbu9BQS4ipivksy0aFsjtCjqaA$
 #########################################
 0x0.st
 eep.io
@@ -1143,6 +1143,7 @@ cdn.arduino.cc
 cdn.builder.io
 cdn.candid.org
 cdn.channel.io
+cdn.cnstrc.com
 cdn.concert.io
 .cdn.cwinfo.net
 cdn.cxense.com
