@@ -1,18 +1,18 @@
 # Mirrored by GitHub Actions
-# Updated at: 2026-12-24 18:52:24 UTC
+# Updated at: 2026-12-25 06:19:14 UTC
 # Source file: Speedtest-DomainSet.list
 
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-23T21:55:19.998Z
-# Size: 3618
+# Last Updated: 2026-12-24T21:57:49.971Z
+# Size: 3619
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:Sg5hO41vI0IjLDst8vtKTfaAzV6jZrDcEGdbrKTFm8g$
+# $content-hash-v1$:3t3GySXg6AEBur75Myiri5A_JjFoB_6pdeMDufRHW-M$
 #########################################
 .fast.com
 fastme.ir
@@ -1307,6 +1307,7 @@ speedtest.oit.duke.edu
 speedtest.okencore.com
 .speedtest.ozarksgo.net
 speedtest.p1.mhn.cloud
+speedtest.paulannes.fr
 speedtest.pemtelco.com
 speedtest.pineland.net
 speedtest.pingless.com
